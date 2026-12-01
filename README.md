@@ -4,6 +4,9 @@ A lightweight BepInEx plugin that draws coloured smoke trails from an aircraft's
 
 一个轻量的 BepInEx 插件：从战机翼尖拉出彩色烟迹，可选联机状态同步。
 
+=========1000% coded by DeepseekV4.1F=========
+=========1000% coded by DeepseekV4.1F=========
+=========1000% coded by DeepseekV4.1F=========
 ---
 
 ## Features / 功能
